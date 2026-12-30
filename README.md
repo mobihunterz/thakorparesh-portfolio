@@ -1,7 +1,7 @@
 # Pareshkumar Thakor
 **iOS Engineer**
 
-[Email](mailto:thakorparesh@ymail.com) | [LinkedIn](linkedin.com/in/pareshthakor)
+[Email](mailto:thakorparesh@ymail.com) | [LinkedIn](https://www.linkedin.com/in/pareshthakor/)
 
 
 I have 15+ years of native iOS experience with Swift, SwiftUI, UIKit and Objective-C. I've worked on banking, fintech, healthcare, fitness and location based apps, mostly from the first screen to the App Store.
